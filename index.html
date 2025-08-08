@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="active">Portfolio</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <a href="#contact" class="contact">Contact Me</a>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hi</h3>
+      <h1>I'm <span>Kaniesh Raj R</span>, a <span id="typed-skill" class="typed-skill"></span></h1>
+      <p>
+        Passionate frontend developer skilled in HTML, CSS, JavaScript, and React.
+        I craft responsive, user-friendly interfaces with clean code and modern design
+        to enhance user experience across all devices.
+      </p>
+      <div class="btn-box">
+        <button class="btn-1">Hire Me</button>
+        <button class="btn-2">Experience</button>
+      </div>
+    </div>
+    <div class="img-box">
+      <img src="face photo.jpg" class="round" alt="Profile">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="about image.jpg" alt="About Me" />
+    </div>
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>Frontend Developer & UI Designer | React Developer | Software Engineer</h3>
+      <p>
+        I'm a passionate developer skilled in creating dynamic, responsive web applications using HTML, CSS, JavaScript, and React. With additional experience in Java and Python, I also bring backend logic and software development capabilities. I design user-friendly interfaces and interactive experiences using modern tools like Git, GitHub, Figma, Framer, Webflow, and Adobe Illustrator.
+      </p>
+      <a href="#experience" class="btn-2">Experience</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section" id="skills">
+    <h2>Programming Languages</h2>
+    <div class="skills-grid">
+      <div class="skill-item"><i class="bx bxl-java"></i><p>Java</p></div>
+      <div class="skill-item"><i class="bx bxl-python"></i><p>Python</p></div>
+      <div class="skill-item"><i class="bx bxl-html5"></i><p>HTML</p></div>
+      <div class="skill-item"><i class="bx bxl-css3"></i><p>CSS</p></div>
+      <div class="skill-item"><i class="bx bxl-javascript"></i><p>JavaScript</p></div>
+    </div>
+
+    <h2>Tools & Platforms</h2>
+    <div class="skills-grid">
+      <div class="skill-item"><i class="bx bxl-git"></i><p>Git</p></div>
+      <div class="skill-item"><i class="bx bxl-github"></i><p>GitHub</p></div>
+      <div class="skill-item"><i class="bx bxl-figma"></i><p>Figma</p></div>
+      <div class="skill-item"><img class="skill-img" src="Framer logo.png" alt="Framer"><p>Framer</p></div>
+      <div class="skill-item"><img class="skill-img" src="webflow logo.png" alt="Webflow"><p>Webflow</p></div>
+      <div class="skill-item"><i class="bx bxl-adobe"></i><p>Illustrator</p></div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="achievements-section" id="achievements">
+    <h2 class="section-title">My <span>Achievements</span></h2>
+    <div class="achievements-carousel">
+      <button class="carousel-btn prev" id="prevAch"><i class="bx bx-chevron-left"></i></button>
+      <ul class="carousel-track">
+        <li class="achievement-card">
+          <h3>Oracle APEX Cloud Certification</h3>
+          <p>An Oracle APEX Cloud Developer Professional certification signifies practical expertise and in-depth knowledge in designing, developing, and deploying Oracle APEX applications.</p>
+        </li>
+        <li class="achievement-card">
+          <h3>Ideathon Winner</h3>
+          <p>3rd place in college Hackathon 2024 with a real‑time collaborative coding platform with cash prize of 2000 rupees.</p>
+        </li>
+        <li class="achievement-card">
+          <h3>Gameathon Winner</h3>
+          <p>2nd place amont the contestants for innovative UI & performance using Unity with cash prize of 3000 rupees.</p>
+        </li>
+        <li class="achievement-card">
+          <h3>Open‑Source Contributor</h3>
+          <p>Regular GitHub contributor: bug fixes, feature PRs, documentation improvements.</p>
+        </li>
+      </ul>
+      <button class="carousel-btn next" id="nextAch"><i class="bx bx-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects-section" id="projects">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="project-cards-container">
+      <div class="project-card-3d">
+        <img src="proj1.jpg" alt="Project 1" class="project-3d-img" />
+        <div class="project-3d-content">
+          <h3>Trip Master</h3>
+          <p>Crafted with React & Framer Motion, featuring dark mode and responsive design.</p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+      <div class="project-card-3d">
+        <img src="pro2.png" alt="Project 2" class="project-3d-img" />
+        <div class="project-3d-content">
+          <h3>Hangman Game</h3>
+          <p>Built using python and DB browser(SQLite).</p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+      <div class="project-card-3d">
+        <img src="proj3.png" alt="Project 3" class="project-3d-img" />
+        <div class="project-3d-content">
+          <h3>Life Link</h3>
+          <p>Organ Donation with the tracking system.</p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+      <div class="project-card-3d">
+       <img src="pro4.png" alt="Project 3" class="project-3d-img" />
+        <div class="project-3d-content">
+          <h3>Lumi Wed</h3>
+           <p>Online Wedding Photoshoot booking app Using Figma with attractive UI Design</p>
+             <a href="https://www.figma.com/proto/4qV0huqqiI6HMcN9wV5kbR/Untitled?node-id=61-25&starting-point-node-id=1%3A2&embed-host=share" target="_blank">
+              View Project
+            </a>
+          </div>
+        </div>
+        <div class="project-card-3d">
+       <img src="pro5.png" alt="Project 3" class="project-3d-img" />
+        <div class="project-3d-content">
+          <h3>Mall Probe</h3>
+           <p>Online Mall Navigation app Using Figma with attractive UI design</p>
+             <a href="https://www.figma.com/proto/GmIBz05fCkeTNUzBmXz0ZL/Mall-Navigation-App--Community-?node-id=343-2&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=343%3A2&embed-host=share" target="_blank">
+              View Project
+            </a>
+          </div>
+        </div>
+     
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education-section" id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Bachelor of Computer Science and Design</h3>
+          <h4>Kongu Engineering College</h4>
+          <span>2023 - 2027</span>
+          <p>CGPA: 8.54<br>
+             Specialized in frontend development and UI/UX design, participated in major tech events and open-source contributions.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>HSC</h3>
+          <h4>Sri Chaitanya Techno School</h4>
+          <span>2021 - 2023</span>
+          <p>Percentage: 80%<br>
+            Focused on Computer Science and Mathematics with strong fundamentals in programming and logic building.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>SSLC</h3>
+          <h4>Sri Chaitanya Techno School</h4>
+          <span>2020 - 2021</span>
+          <p>Percentage: 81%<br>
+            Developed keen interest in computers and started learning basic coding skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience-section" id="experience">
+    <h2 class="experience-title">Professional <span>Experience</span></h2>
+    <div class="experience-timeline">
+      <div class="exp-entry">
+        <div class="exp-box">
+          <h3>Frontend Developer Intern</h3>
+          <span class="exp-duration">Jan 2024 - May 2024</span>
+          <p>Worked on user-centric web apps using React.</p>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-box">
+          <h3>Freelance Web Designer</h3>
+          <span class="exp-duration">Jun 2023 - Dec 2023</span>
+          <p>Created responsive websites using HTML, CSS, and JS.</p>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-box">
+          <h3>Open Source Contributor</h3>
+          <span class="exp-duration">2022 - Present</span>
+          <p>Contributed to React-based repositories on GitHub.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <h2 class="contact-title">Get in <span>Touch</span></h2>
+    <div class="contact-container">
+      <form class="contact-form" action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <h3>Contact Info</h3>
+        <p><i class='bx bxs-map'></i> Salem, Tamil Nadu, India</p>
+        <p><i class='bx bxs-phone'></i> +91 86082 69338</p>
+        <p><i class='bx bxs-envelope'></i> kanieshraj29@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><i class="bx bxl-facebook-circle"></i></a>
+      <a href="#"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="#"><i class="bx bxl-twitter"></i></a>
+      <a href="#"><i class="bx bxl-instagram-alt"></i></a>
+      <a href="https://github.com/yourusername" target="_blank"><i class="bx bxl-github"></i></a>
+    </div>
+    <ul class="list">
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+    </ul>
+    <p class="copyright">
+      © 2025 Kaniesh Raj R. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
